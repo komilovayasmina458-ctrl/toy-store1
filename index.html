@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToyStore — Магазин игрушек</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">ToyStore</div>
+            <nav class="nav">
+                <a href="#" class="nav__link">Catalog</a>
+                <a href="#" class="nav__link">Delivery</a>
+                <a href="#" class="nav__link">About</a>
+                <a href="#" class="nav__link">Contacts</a>
+            </nav>
+            <div class="cart">
+                Cart <span class="cart__count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" style="background-image: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0.1)), url('img/1.png');">
+        <div class="hero__card">
+            <span class="hero__subtitle">Say Hello to</span>
+            <h1 class="hero__title">Free Ecommerce Template for Webflow</h1>
+            <a href="#" class="btn btn--green">Open Shop</a>
+        </div>
+    </section>
+
+    <section class="categories container">
+        <div class="category-card category-card--yellow">
+            <div class="category-card__content">
+                <h3>Stuffed Animals</h3>
+                <a href="#" class="btn btn--white">Shop Now</a>
+            </div>
+            <div class="category-card__img-wrapper">
+                <img src="IMAGE (2).png" alt="Stuffed Animals Category">
+            </div>
+        </div>
+        <div class="category-card category-card--pink">
+            <div class="category-card__content">
+                <h3>Wooden Toys</h3>
+                <a href="#" class="btn btn--white">Shop Now</a>
+            </div>
+            <div class="category-card__img-wrapper">
+                <img src="IMAGE.png" alt="Wooden Toys Category">
+            </div>
+        </div>
+    </section>
+
+    <section class="products container">
+        <div class="products__header">
+            <h2>Stuffed Animals</h2>
+            <a href="#" class="products__link">See All Layouts</a>
+        </div>
+        <div class="products__grid">
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (2).png" alt="Teddy Bear">
+                </div>
+                <h4 class="product-card__title">Teddy Bear</h4>
+                <span class="product-card__price">$ 30.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (10).png" alt="Mega Plush Dino">
+                </div>
+                <h4 class="product-card__title">Mega Plush Dino</h4>
+                <span class="product-card__price">$ 25.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (6).png" alt="Cute Dog">
+                </div>
+                <h4 class="product-card__title">Cute Dog</h4>
+                <span class="product-card__price">$ 22.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (7).png" alt="Little Fox">
+                </div>
+                <h4 class="product-card__title">Little Fox</h4>
+                <span class="product-card__price">$ 18.00 USD</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="products container">
+        <div class="products__header">
+            <h2>Wooden Toys</h2>
+            <a href="#" class="products__link">See All Layouts</a>
+        </div>
+        <div class="products__grid">
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (3).png" alt="Happy Blocks">
+                </div>
+                <h4 class="product-card__title">Happy Blocks</h4>
+                <span class="product-card__price">$ 35.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (1).png" alt="Wooden Train">
+                </div>
+                <h4 class="product-card__title">Wooden Train</h4>
+                <span class="product-card__price">$ 40.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (5).png" alt="Wooden Camera">
+                </div>
+                <h4 class="product-card__title">Wooden Camera</h4>
+                <span class="product-card__price">$ 20.00 USD</span>
+            </div>
+            <div class="product-card">
+                <div class="product-card__img">
+                    <img src="IMAGE (8).png" alt="Wooden Rabbit">
+                </div>
+                <h4 class="product-card__title">Wooden Rabbit</h4>
+                <span class="product-card__price">$ 15.00 USD</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="promo-banner" style="background-image: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('img/12.png');">
+        <div class="promo-banner__content">
+            <p>About Business</p>
+            <h2>Watch Our Story</h2>
+            <button class="play-btn">▶</button>
+        </div>
+    </section>
+
+    <section class="info-block container">
+        <div class="info-block__text">
+            <span class="tag">Made for kids</span>
+            <h2>Available for FREE!</h2>
+            <p>A beautiful, clean and modern Webflow ecommerce template for your next toy store project. Download it for free today!</p>
+            <a href="#" class="btn btn--green">Get It Now</a>
+        </div>
+        <div class="info-block__image">
+            <img src="IMAGE (9).png" alt="Kids Promo Image">
+        </div>
+    </section>
+
+    <section class="subscribe container">
+        <div class="subscribe__box">
+            <div class="subscribe__text">
+                📧 Subscribe to our newsletter & get <span>10% Coof!</span>
+            </div>
+            <form class="subscribe__form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn btn--green">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="instagram container">
+        <span class="tag">@ToyStore</span>
+        <h3>We're on Instagram</h3>
+        <div class="instagram__grid">
+            <div class="instagram__item"><img src="Frame.png" alt="Insta 1">
+                <a href="#" class="btn btn--green" style="margin-top: 30px;">See More Photos</a>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="logo">ToyStore</div>
+            <nav class="footer__nav">
+                <a href="#">Home</a>
+                <a href="#">Catalog</a>
+                <a href="#">Delivery</a>
+                <a href="#">About</a>
+                <a href="#">Contacts</a>
+            </nav>
+            <div class="footer__socials">
+                
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
